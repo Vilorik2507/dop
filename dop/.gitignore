@@ -1,32 +1,24 @@
-# Prerequisites
-*.d
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
+# Сборка
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+
+# Объектные и исполняемые файлы
 *.obj
-
-# Precompiled Headers
-*.gch
+*.exe
+*.pdb
+*.ilk
 *.pch
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
+# Временные файлы
+*.log
+*.tmp
